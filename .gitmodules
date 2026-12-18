@@ -1,0 +1,8 @@
+[submodule "cloud-for-sss-infra"]
+	path = cloud-for-sss-infra
+	url = https://github.com/M0zzi3/cloud-for-sss-infra.git
+	branch = main
+[submodule "cloud-for-sss-app"]
+	path = cloud-for-sss-app
+	url = https://github.com/M0zzi3/cloud-for-sss-app.git
+	branch = main

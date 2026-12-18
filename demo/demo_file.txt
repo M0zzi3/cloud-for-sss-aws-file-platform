@@ -1,0 +1,3 @@
+Cloud for SSS - Live Presentation Demo File
+Uploaded via Serverless API (API Gateway + AWS Lambda)
+Stored in Private S3 + DynamoDB and downloaded via 5-minute SigV4 Pre-Signed URL.
