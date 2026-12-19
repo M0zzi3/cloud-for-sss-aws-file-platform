@@ -1,9 +1,5 @@
 # Cloud for SSS - Split-Stack AWS File-Sharing Platform
 
-> **Course Capstone Project (Thomas More - Cloud for SSS)** · **Status:** Completed, Defended & Passed
->
-> This umbrella workspace ties together the two independent production repositories that make up the platform, documenting the **end-to-end architecture**, **design rationale**, **phased development roadmap**, and **chronological engineering retrospective** (superseding the retired `ProjectPlan.md`, `roadmap.md`, and `LOGBOOK.md`).
-
 ### Component Repositories (Operational Guides & Code)
 
 | Repository                                                                        | Role                                                                                                                                                           | Detailed Operational Docs                                                                                                                                                            |
